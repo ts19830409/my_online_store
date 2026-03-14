@@ -1,10 +1,193 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="../css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="../css/bootstrap-icons.css" rel="stylesheet"/>
+    <style>
+        body, .container-fluid {
+            padding: 0;
+            margin: 0;
+            overflow-x: hidden;  /* убирает горизонтальную прокрутку */
+        }
+        .dropdown-menu.bg-dark .dropdown-item:hover {
+            background-color: #0d6efd !important;
+            color: white !important;
+        }
+    </style>
 </head>
 <body>
+<div class="container-fluid">
+    <div class='row'>
+        <!-- Левая колонка -->
+        <div class='col-3 bg-dark text-white' style="min-height: 100vh; display: flex; flex-direction: column;">
+            <!-- Верхняя часть -->
+            <div>
+                <!-- Эмблема и заголовок Меню -->
+                <div class="d-flex align-items-center mt-3 mb-2">
+                    <img src="../images/Python_logo.png" alt="Логотип" class="me-2" style="width: 40px; height: 40px;">
+                    <span class="fs-3 fw-bold">Меню</span>
+                </div>
+                <!-- Разделительная черта -->
+                <hr class="border-white opacity-50">
+
+                <!-- Пункты меню -->
+                <div>
+                    <a href="/index/" class="btn btn-outline-primary rounded-pill w-100 mb-2">
+                        <i class="bi bi-house me-2"></i> Главная
+                    </a>
+                    <a href="/" class="btn btn-primary rounded-pill w-100 mb-2 active">
+                        <i class="bi bi-speedometer2 me-2"></i> Категории
+                    </a>
+                    <a href="/orders/" class="btn btn-outline-primary rounded-pill w-100 mb-2">
+                        <i class="bi bi-cart4 me-2"></i> Заказы
+                    </a>
+                    <a href="/contacts/" class="btn btn-outline-primary rounded-pill w-100 mb-2">
+                        <i class="bi bi-person-circle me-2"></i> Контакты
+                    </a>
+                </div>
+            </div>
+
+            <!-- НИЖНЯЯ ЧАСТЬ -->
+            <div class="mt-auto">
+                <!-- Разделительная черта -->
+                <hr class="border-white opacity-50">
+
+                <!-- Выпадающее меню пользователя -->
+                <div class="dropdown mt-3 mb-3">
+                    <button class="btn btn-dark dropdown-toggle w-100 d-flex align-items-center" type="button"
+                            data-bs-toggle="dropdown">
+                        <img src="../images/avatar.png" alt="Аватар" class="me-2 rounded-circle"
+                             style="width: 32px; height: 32px; object-fit: cover;">
+                        <span>Пользователь</span>
+                    </button>
+
+                    <ul class="dropdown-menu w-100 bg-dark">
+                        <li>
+                            <a class="dropdown-item text-white" href="/profile/">
+                                <i class="bi bi-person me-2"></i>Профиль
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item text-white" href="/logout/">
+                                <i class="bi bi-box-arrow-right me-2"></i>Выход
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div> <!-- Конец левой колонки -->
+
+        <!-- Правая колонка -->
+        <div class='col-9'>
+            <div class="container mt-3 pt-4">
+                <h3 class="text-center">Каталог</h3>
+                <div class="container mt-4">
+                    <!-- Ряд для товаров -->
+                    <div class='row'>
+
+                        <!-- Товар 1 -->
+                        <div class='col-6 d-flex justify-content-center mb-4'>
+                            <div class="card" style="width: 15rem">
+                                <img src="../images/no_signal.png" class="card-img-top"
+                                     alt="Изображение временно недоступно">
+                                <div class="card-body">
+                                    <p class="card-text">This is a wider card with supporting text below as a natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex gap-2">
+                                                <a href="#" class="btn btn-outline-secondary btn-sm">View</a>
+                                                <a href="#" class="btn btn-outline-secondary btn-sm">Edit</a>
+                                            </div>
+                                            <small class="text-muted">9 mins</small>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Товар 2 -->
+                        <div class='col-6 d-flex justify-content-center mb-4'>
+                            <div class="card" style="width: 15rem">
+                                <img src="../images/no_signal.png" class="card-img-top"
+                                     alt="Изображение временно недоступно">
+                                <div class="card-body">
+                                    <p class="card-text">This is a wider card with supporting text below as a natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex gap-2">
+                                                <a href="#" class="btn btn-outline-secondary btn-sm">View</a>
+                                                <a href="#" class="btn btn-outline-secondary btn-sm">Edit</a>
+                                            </div>
+                                            <small class="text-muted">9 mins</small>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Товар 3 -->
+                        <div class='col-6 d-flex justify-content-center mb-4'>
+                            <div class="card" style="width: 15rem">
+                                <img src="../images/no_signal.png" class="card-img-top"
+                                     alt="Изображение временно недоступно">
+                                <div class="card-body">
+                                    <p class="card-text">This is a wider card with supporting text below as a natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex gap-2">
+                                                <a href="#" class="btn btn-outline-secondary btn-sm">View</a>
+                                                <a href="#" class="btn btn-outline-secondary btn-sm">Edit</a>
+                                            </div>
+                                            <small class="text-muted">9 mins</small>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Товар 4 -->
+                        <div class='col-6 d-flex justify-content-center mb-4'>
+                            <div class="card" style="width: 15rem">
+                                <img src="../images/no_signal.png" class="card-img-top"
+                                     alt="Изображение временно недоступно">
+                                <div class="card-body">
+                                    <p class="card-text">This is a wider card with supporting text below as a natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex gap-2">
+                                                <a href="#" class="btn btn-outline-secondary btn-sm">View</a>
+                                                <a href="#" class="btn btn-outline-secondary btn-sm">Edit</a>
+                                            </div>
+                                            <small class="text-muted">9 mins</small>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> <!-- Конец row -->
+</div> <!-- Конец container-fluid -->
+
+<!-- Скрипт для работы выпадающего меню -->
+<script src="../js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
