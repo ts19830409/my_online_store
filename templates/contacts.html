@@ -3,9 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="../css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="../css/bootstrap-icons.css" rel="stylesheet"/>
+    <title>online_store</title>
+    <link rel="icon" href="https://getbootstrap.com/docs/5.3/assets/img/favicons/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <style>
         body, .container-fluid {
             padding: 0;
@@ -90,27 +91,31 @@
                     <!-- Форма обратной связи -->
                     <div class='col-6 d-flex justify-content-center mb-4'>
                         <div style="width: 100%; max-width: 400px;">
-                            <!-- Поле для имени -->
-                            <div class="mb-3">
-                                <label for="name" class="form-label">Имя</label>
-                                <input type="text" class="form-control" id="name" placeholder="Введите ваше имя">
-                            </div>
+                            <form method="POST" action="/">
+                                <!-- Поле для имени -->
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Имя</label>
+                                    <input type="text" class="form-control" id="name" name="name"
+                                           placeholder="Введите ваше имя">
+                                </div>
 
-                            <!-- Поле для email -->
-                            <div class="mb-3">
-                                <label for="email" class="form-label">Email address</label>
-                                <input type="email" class="form-control" id="email" placeholder="name@example.com">
-                            </div>
+                                <!-- Поле для email -->
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email address</label>
+                                    <input type="email" class="form-control" id="email" name="email"
+                                           placeholder="name@example.com">
+                                </div>
 
-                            <!-- Поле для сообщения -->
-                            <div class="mb-3">
-                                <label for="message" class="form-label">Сообщение</label>
-                                <textarea class="form-control" id="message" rows="6"
-                                          placeholder="Введите ваше сообщение"></textarea>
-                            </div>
+                                <!-- Поле для сообщения -->
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Сообщение</label>
+                                    <textarea class="form-control" id="message" name="message" rows="6"
+                                              placeholder="Введите ваше сообщение"></textarea>
+                                </div>
 
-                            <!-- Кнопка отправить -->
-                            <button type="submit" class="btn btn-primary" style="width: 100px;">Отправить</button>
+                                <!-- Кнопка отправить -->
+                                <button type="submit" class="btn btn-primary" style="width: 100px;">Отправить</button>
+                            </form>
                         </div>
                     </div>
 
@@ -137,7 +142,7 @@
 </div> <!-- Конец container-fluid -->
 
 <!-- Скрипт для работы выпадающего меню -->
-<script src="../js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
